@@ -35,19 +35,26 @@ export function SiteHeader({ locale, dictionary }: SiteHeaderProps) {
           />
         </Link>
 
+        {/* Desktop: the pages sit together in one pill; booking a transport stands out at its end. */}
         <nav
           aria-label={header.mainNavLabel}
-          className="ml-6 hidden items-center gap-1 lg:flex"
+          className="ml-6 hidden items-center gap-1 rounded-full border border-ink-foreground/10 bg-ink-raised/60 p-1 lg:flex"
         >
           {links.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="rounded-lg px-3 py-2.5 text-sm font-medium text-ink-muted transition-colors hover:text-ink-foreground"
+              className="rounded-full px-3.5 py-2 text-sm font-medium text-ink-muted transition-colors hover:bg-ink-foreground/10 hover:text-ink-foreground"
             >
               {link.label}
             </Link>
           ))}
+          <Link
+            href={`/${locale}/booking`}
+            className="rounded-full border border-primary/60 px-3.5 py-2 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+          >
+            {dictionary.bookingPage.promo.link}
+          </Link>
         </nav>
 
         <div className="ml-auto flex items-center gap-2">
@@ -61,6 +68,7 @@ export function SiteHeader({ locale, dictionary }: SiteHeaderProps) {
             <MobileNav
               locale={locale}
               links={links}
+              booking={{ href: `/${locale}/booking`, label: dictionary.bookingPage.promo.link }}
               labels={{
                 menu: header.menuLabel,
                 close: header.closeLabel,

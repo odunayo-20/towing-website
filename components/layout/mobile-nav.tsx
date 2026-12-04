@@ -23,11 +23,13 @@ export interface NavLink {
 interface MobileNavProps {
   locale: Locale;
   links: NavLink[];
+  /** The call to action shown after the pages, set apart as a button. */
+  booking: NavLink;
   labels: { menu: string; close: string; mainNav: string; languages: string };
 }
 
 /** Menu for screens below `lg`, where the inline navigation is hidden. */
-export function MobileNav({ locale, links, labels }: MobileNavProps) {
+export function MobileNav({ locale, links, booking, labels }: MobileNavProps) {
   return (
     <Sheet>
       <SheetTrigger
@@ -66,6 +68,13 @@ export function MobileNav({ locale, links, labels }: MobileNavProps) {
               </li>
             ))}
           </ul>
+          <SheetClose
+            nativeButton={false}
+            render={<Link href={booking.href} />}
+            className="mt-5 flex min-h-12 items-center justify-center rounded-full border border-primary/60 px-5 text-base font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+          >
+            {booking.label}
+          </SheetClose>
         </nav>
 
         <LanguageLinks locale={locale} label={labels.languages} />
