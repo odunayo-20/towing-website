@@ -43,6 +43,14 @@ const de: Dictionary = {
     callCta: "Jetzt anrufen",
     imageAlt: "Surać-Abschleppwagen transportiert einen beschädigten Transporter auf einer Küstenstraße",
     photoAlt: "Surać-Abschleppwagen transportiert einen SUV auf einer Küstenstraße",
+    slider: {
+      region: "Fotos unserer Arbeit",
+      pause: "Diashow anhalten",
+      play: "Diashow starten",
+      previous: "Vorheriges Foto",
+      next: "Nächstes Foto",
+      goTo: "Foto {number} anzeigen",
+    },
   },
   services: {
     title: "Was wir tun",

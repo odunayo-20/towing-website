@@ -43,6 +43,14 @@ const cs: Dictionary = {
     callCta: "Zavolat hned",
     imageAlt: "Odtahový vůz Surać převáží poškozenou dodávku po pobřežní silnici",
     photoAlt: "Odtahový vůz Surać převáží SUV po pobřežní silnici",
+    slider: {
+      region: "Fotografie naší práce",
+      pause: "Pozastavit prezentaci",
+      play: "Spustit prezentaci",
+      previous: "Předchozí fotografie",
+      next: "Další fotografie",
+      goTo: "Zobrazit fotografii {number}",
+    },
   },
   services: {
     title: "Co děláme",

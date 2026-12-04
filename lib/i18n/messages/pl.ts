@@ -43,6 +43,14 @@ const pl: Dictionary = {
     callCta: "Zadzwoń teraz",
     imageAlt: "Laweta Surać przewożąca uszkodzonego busa nadmorską drogą",
     photoAlt: "Laweta Surać przewożąca SUV-a nadmorską drogą",
+    slider: {
+      region: "Zdjęcia naszej pracy",
+      pause: "Wstrzymaj pokaz slajdów",
+      play: "Uruchom pokaz slajdów",
+      previous: "Poprzednie zdjęcie",
+      next: "Następne zdjęcie",
+      goTo: "Pokaż zdjęcie {number}",
+    },
   },
   services: {
     title: "Czym się zajmujemy",

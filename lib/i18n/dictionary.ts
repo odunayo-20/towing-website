@@ -54,6 +54,7 @@ export interface Dictionary {
     imageAlt: string;
     /** Describes the photo at the top of the home page. */
     photoAlt: string;
+    slider: { region: string; pause: string; play: string; previous: string; next: string; goTo: string };
   };
   services: {
     title: string;

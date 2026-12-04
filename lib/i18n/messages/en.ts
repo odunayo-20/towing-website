@@ -43,6 +43,14 @@ const en: Dictionary = {
     callCta: "Call now",
     imageAlt: "Surać tow truck carrying a damaged van along a coastal road",
     photoAlt: "Surać tow truck carrying an SUV along a coastal road",
+    slider: {
+      region: "Photos of our work",
+      pause: "Pause slideshow",
+      play: "Play slideshow",
+      previous: "Previous photo",
+      next: "Next photo",
+      goTo: "Show photo {number}",
+    },
   },
   services: {
     title: "What we do",

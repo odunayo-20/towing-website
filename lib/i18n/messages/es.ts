@@ -43,6 +43,14 @@ const es: Dictionary = {
     callCta: "Llamar ahora",
     imageAlt: "Grúa de Surać transportando una furgoneta dañada por una carretera costera",
     photoAlt: "Grúa de Surać transportando un SUV por una carretera costera",
+    slider: {
+      region: "Fotos de nuestro trabajo",
+      pause: "Pausar la presentación",
+      play: "Reanudar la presentación",
+      previous: "Foto anterior",
+      next: "Foto siguiente",
+      goTo: "Mostrar la foto {number}",
+    },
   },
   services: {
     title: "Qué hacemos",

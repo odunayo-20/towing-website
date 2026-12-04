@@ -43,6 +43,14 @@ const it: Dictionary = {
     callCta: "Chiama ora",
     imageAlt: "Carro attrezzi Surać che trasporta un furgone danneggiato lungo una strada costiera",
     photoAlt: "Carro attrezzi Surać che trasporta un SUV lungo una strada costiera",
+    slider: {
+      region: "Foto del nostro lavoro",
+      pause: "Metti in pausa la presentazione",
+      play: "Avvia la presentazione",
+      previous: "Foto precedente",
+      next: "Foto successiva",
+      goTo: "Mostra la foto {number}",
+    },
   },
   services: {
     title: "Cosa facciamo",

@@ -43,6 +43,14 @@ const hr: Dictionary = {
     callCta: "Nazovite odmah",
     imageAlt: "Surać šlep vozilo prevozi oštećeni kombi uz obalnu cestu",
     photoAlt: "Surać šlep vozilo prevozi SUV uz obalnu cestu",
+    slider: {
+      region: "Fotografije naših usluga",
+      pause: "Zaustavi prikaz",
+      play: "Pokreni prikaz",
+      previous: "Prethodna fotografija",
+      next: "Sljedeća fotografija",
+      goTo: "Prikaži fotografiju {number}",
+    },
   },
   services: {
     title: "Što radimo",

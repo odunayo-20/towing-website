@@ -43,6 +43,14 @@ const sl: Dictionary = {
     callCta: "Pokličite zdaj",
     imageAlt: "Vlečno vozilo Surać prevaža poškodovan kombi ob obalni cesti",
     photoAlt: "Vlečno vozilo Surać prevaža SUV ob obalni cesti",
+    slider: {
+      region: "Fotografije našega dela",
+      pause: "Ustavi predstavitev",
+      play: "Zaženi predstavitev",
+      previous: "Prejšnja fotografija",
+      next: "Naslednja fotografija",
+      goTo: "Pokaži fotografijo {number}",
+    },
   },
   services: {
     title: "Kaj počnemo",
